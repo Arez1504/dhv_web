@@ -9,9 +9,9 @@
   <name>dhv_web_java1 Maven Webapp</name>
 
   <properties>
-    <!-- Thiết lập Java 21 -->
-    <maven.compiler.source>21</maven.compiler.source>
-    <maven.compiler.target>21</maven.compiler.target>
+    <!-- Thiết lập Java 11 -->
+    <maven.compiler.source>11</maven.compiler.source>
+    <maven.compiler.target>11</maven.compiler.target>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
   </properties>
 
@@ -39,7 +39,7 @@
       <version>5.10.2</version>
       <scope>test</scope>
     </dependency>
-
+<!--Bổ sung thư viện kết nối MySQL-->
   <dependency>
     <groupId>com.mysql</groupId>
     <artifactId>mysql-connector-j</artifactId>

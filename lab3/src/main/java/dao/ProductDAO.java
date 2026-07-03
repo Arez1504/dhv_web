@@ -19,16 +19,8 @@ public class ProductDAO {
 
     List<Product> list = new ArrayList<>();
 
-    String sql = """
-            SELECT productId,
-                   productName,
-                   supplierId,
-                   categoryId,
-                   quantityPerUnit,
-                   unitPrice,
-                   unitsInStock
-            FROM Product
-            """;
+    String sql = "SELECT productId, productName, supplierId, categoryId, "
+            + "quantityPerUnit, unitPrice, unitsInStock FROM Product";
 
     try (
             Connection conn = new DBContext().getConnection();
